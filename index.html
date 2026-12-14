@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#087cf0">
+  <meta name="description" content="PinPlayerは、動画を手軽に整理して楽しむための動画プレーヤーです。">
+  <title>PinPlayer - 動画を、もっと自由に。</title>
+  <link rel="icon" href="assets/pinplayer-icon.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#top"><img src="assets/pinplayer-icon.webp" alt=""><span>PinPlayer</span></a>
+  <button class="menu-toggle" aria-label="メニューを開く" aria-expanded="false">☰</button>
+  <nav class="nav">
+    <a href="#features">機能紹介</a><a href="#updates">アップデート</a><a href="#faq">よくある質問</a><a class="nav-contact" href="#contact">お問い合わせ</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-copy">
+      <span class="eyebrow"><span class="dot"></span> YOUR VIDEO, YOUR WAY</span>
+      <h1>動画を、もっと<br><span>自由に。</span></h1>
+      <p class="hero-lead">見たい動画を、見たい順番で。<br>PinPlayerで、いつもの動画視聴をもっと快適に。</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#download">アプリを入手する <span>→</span></a>
+        <a class="button button-ghost" href="#features">機能を見る</a>
+      </div>
+      <p class="small-note">動画を整理して、自分だけの再生スタイルに。</p>
+    </div>
+    <div class="hero-art">
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="icon-card"><img src="assets/pinplayer-icon.webp" alt="PinPlayer アプリアイコン"></div>
+      <span class="float-tag tag-play">▶ かんたん再生</span>
+      <span class="float-tag tag-folder">▤ 動画を整理</span>
+      <span class="spark spark-a">✦</span><span class="spark spark-b">✦</span>
+    </div>
+    <div class="wave"></div>
+  </section>
+
+  <section class="intro section-wrap">
+    <p class="section-kicker">ABOUT PINPLAYER</p>
+    <h2>お気に入りの動画を、<br class="mobile-only">自分らしく楽しもう。</h2>
+    <p class="section-desc"><span id="site-description">PinPlayerは、スマートフォン内の動画を見やすく整理し、快適に再生するための動画プレーヤーです。</span></p>
+  </section>
+
+  <section class="features section-wrap" id="features">
+    <div class="section-heading"><div><p class="section-kicker">FEATURES</p><h2>PinPlayerの機能</h2></div><p>毎日の動画視聴を、シンプルに。</p></div>
+    <div class="feature-grid">
+      <article class="feature-card"><div class="feature-icon blue">▤</div><h3>フォルダで整理</h3><p>フォルダごとに動画をまとめて、目的の動画を探しやすく。</p></article>
+      <article class="feature-card"><div class="feature-icon yellow">▶</div><h3>自由な再生</h3><p>動画を選んで再生。シャッフル再生にも対応した使い方を目指します。</p></article>
+      <article class="feature-card"><div class="feature-icon cyan">↔</div><h3>見やすく操作</h3><p>再生中の操作や画面表示を、動画に合わせて快適に。</p></article>
+      <article class="feature-card"><div class="feature-icon pink">▣</div><h3>動画情報を管理</h3><p>動画の一覧から、ファイル情報や整理に関する操作を確認。</p></article>
+    </div>
+    <p class="feature-footnote">※機能の対応状況はアプリのバージョンによって異なる場合があります。</p>
+  </section>
+
+  <section class="updates" id="updates">
+    <div class="section-wrap update-inner">
+      <div><p class="section-kicker light">LATEST UPDATE</p><h2>最新バージョン情報</h2><p class="update-desc">PinPlayerの更新情報はこちらでお知らせします。</p></div>
+      <div class="version-card">
+        <div class="version-top"><span class="status-pill">VERSION</span><span class="version-number" id="site-version">準備中</span></div>
+        <div class="version-row"><span>リリース日</span><strong id="site-release-date">未設定</strong></div>
+        <div class="version-row"><span>アップデート内容</span><strong id="site-release-notes">公開時に掲載します</strong></div>
+        <a class="button button-download" id="download" href="#contact">ダウンロード情報は準備中 <span>→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq section-wrap" id="faq">
+    <div class="section-heading"><div><p class="section-kicker">FAQ</p><h2>よくある質問</h2></div><p>お困りの際はこちらをご確認ください。</p></div>
+    <div class="faq-list">
+      <details><summary>PinPlayerはどの動画ファイルに対応していますか？</summary><p>対応形式はアプリのバージョンや端末環境によって異なります。最新バージョンの案内をご確認ください。</p></details>
+      <details><summary>スマートフォン内の動画を読み込めません。</summary><p>端末の設定から、PinPlayerに動画・写真やファイルへのアクセス権限が許可されているかご確認ください。</p></details>
+      <details><summary>要望や不具合を報告したいです。</summary><p>ページ下部のお問い合わせフォームから、発生状況やご要望をお知らせください。</p></details>
+      <details><summary>アップデート情報はどこで確認できますか？</summary><p>このページの「最新バージョン情報」に掲載します。</p></details>
+    </div>
+  </section>
+
+  <section class="contact-section" id="contact">
+    <div class="section-wrap contact-layout">
+      <div class="contact-copy"><p class="section-kicker light">CONTACT</p><h2>お問い合わせ</h2><p>ご質問・不具合の報告・機能のご要望など、お気軽にお送りください。</p><p id="contact-email-display" class="contact-email-display" hidden></p><div class="contact-mark">✉</div></div>
+      <form class="contact-form" id="contactForm">
+        <label>お名前 <span class="optional">任意</span><input name="name" type="text" placeholder="例：PinPlayerユーザー"></label>
+        <label>メールアドレス <span class="required">必須</span><input name="email" type="email" placeholder="example@mail.com" required></label>
+        <label>お問い合わせの種類 <span class="required">必須</span>
+          <select name="category" required><option value="">選択してください</option><option>使い方について</option><option>不具合の報告</option><option>機能の要望</option><option>その他</option></select>
+        </label>
+        <label>お問い合わせ内容 <span class="required">必須</span><textarea name="message" rows="5" placeholder="お問い合わせ内容をご入力ください。" required></textarea></label>
+        <p class="form-note">送信前に、入力内容をご確認ください。</p>
+        <button class="button button-primary submit-button" type="submit">入力内容を確認して送信 <span>→</span></button>
+        <p class="form-status" id="formStatus" role="status">※送信機能は、フォーム受付先の設定後に利用できます。</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <a class="brand footer-brand" href="#top"><img src="assets/pinplayer-icon.webp" alt=""><span>PinPlayer</span></a>
+  <div class="footer-links"><a href="#features">機能紹介</a><a href="#updates">アップデート</a><a href="#faq">FAQ</a><a href="#contact">お問い合わせ</a></div>
+  <p>© <span id="year"></span> PinPlayer. All rights reserved.</p>
+</footer>
+<script src="site-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
